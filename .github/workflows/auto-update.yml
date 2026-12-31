@@ -75,6 +75,7 @@ jobs:
             python apisports.py khoga khogatv.m3u &
             python apisports.py phalang phalangtv.m3u &
             python apisports.py xoigac xoigactv.m3u &
+            python apisports.py thovang thovangtv.m3u &
 
             python apisports.py chuoichien chuoichientv.m3u &
             python apisports.py saoke saoketv.m3u &
@@ -138,6 +139,11 @@ jobs:
           if [ -f gavang33tv.m3u ]; then
             echo " " >> ${{ secrets.NAME_TTTHETHAO }}
             cat gavang33tv.m3u >> ${{ secrets.NAME_TTTHETHAO }}
+            echo " " >> ${{ secrets.NAME_TTTHETHAO }}
+          fi
+          if [ -f thovangtv.m3u ]; then
+            echo " " >> ${{ secrets.NAME_TTTHETHAO }}
+            cat thovangtv.m3u >> ${{ secrets.NAME_TTTHETHAO }}
             echo " " >> ${{ secrets.NAME_TTTHETHAO }}
           fi
           if [ -f saoketv.m3u ]; then
